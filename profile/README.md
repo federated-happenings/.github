@@ -41,8 +41,9 @@ flowchart LR
 | | |
 | --- | --- |
 | [**happenings**](https://github.com/federated-happenings/happenings) | The app and the index, in one program |
-
-Plugins and recipes for single websites will get repositories of their own once they exist.
+| [**plugins**](https://github.com/federated-happenings/plugins) | Directory of plugins the app can install |
+| [**plugin-sdg**](https://github.com/federated-happenings/plugin-sdg) | The first plugin, and a template for yours: which Sustainable Development Goals is an event about? |
+| [**recipes**](https://github.com/federated-happenings/recipes) | Reading instructions for single websites, still to come |
 
 ## Join in
 
